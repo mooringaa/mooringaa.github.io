@@ -141,7 +141,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="about"><div class="wrap about">
   <div>
     <h2 style="margin-bottom:20px">About</h2>
-    <p class="big">A lifelong gamer turned game developer. I gained hands-on experience in a game studio at METU Technopark, and running a business and playing in bands shaped how I work: disciplined, creative and team-minded.</p>
+    <p class="big">A lifelong gamer turned game developer. I gained hands-on experience at a game studio and a solar-tech startup in Ankara, and running a business and playing in bands shaped how I work: disciplined, creative and team-minded.</p>
   </div>
   <dl class="facts">
     <div><dt>Education</dt><dd>Computer Engineering, TED University</dd></div>
@@ -228,6 +228,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jobs=[
+ ['Aug 2026 – Sep 2026','Software Intern','Alrod Group A.Ş. (Eyerod), Ankara','Benchmarked an AI and drone-based solar analytics platform against PlanRadar and designed Figma prototypes for four field-operations modules.'],
  ['Aug 2025 – Sep 2025','Mobile Game Development Intern','Frantic Games, ODTÜ Teknokent','Built a top-down shooter in Unity from scratch, covering gameplay, enemy wave systems and UI.'],
  ['Jun 2024 – Present','Owner, then part-time barista','Coffeelin Dessert & Coffee House','Ran the café until January 2026, including operations, social media and promotions.'],
  ['Jul 2024 – Oct 2024','Team Member','Jersey Mike\'s Subs, Rhode Island, USA','Customer service and shift coordination.'],
@@ -238,6 +239,7 @@ document.getElementById('jobs').innerHTML=jobs.map(([t,r,c,d])=>`<article class=
 
 const skills=[
  ['Development',['Unity','Java','C','MySQL (basics)']],
+ ['Product & design',['Figma','UI/UX prototyping','Competitive analysis']],
  ['Music',['Composing','Arranging','Guitar','Music publishing','Logic Pro','FL Studio']],
  ['Media',['Video editing','Adobe Premiere Pro','Canva','Social media management']],
  ['Languages',['English','Turkish','Russian']]
