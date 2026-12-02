@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onur Kaya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a game developer and musician's personal site: calm, confident, professional
+   IDEA liner notes for a record: a portrait, credits, cover art, contact
+   PICTURE the framed portrait beside the name; the covers as a wall in the music band
+   COLOUR one night palette: green-black ground, bone text, forest green for names and actions, pale sage support
+   TYPE Chakra Petch (band lettering) + Inter
+   LAYOUT laptop: name and contact left, portrait right; phone: name, portrait, contact */
+:root{color-scheme:dark;--bg:#0b100d;--bg2:#121a15;--line:#24352a;--ink:#eef3ee;--mute:#a9bcae;--green:#3e9b5f;--deep:#1f5a37;--sage:#a9d8b6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}
+h3{font-size:20px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.muted{color:var(--mute)}
+.big{font-size:clamp(18px,1.8vw,21px);line-height:1.55;color:#dfe8e1}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Chakra Petch",Inter,sans-serif;font-size:18px;margin-right:auto}
+nav .links{display:flex;gap:20px}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.hero{background:radial-gradient(110% 90% at 80% 30%,#163322 0%,var(--bg) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.hero .txt{display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(56px,9vw,116px);line-height:.92}
+.hero h1 span{display:block;color:var(--green)}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--mute)}
+.photo{position:relative;isolation:isolate}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:20px;border:1px solid var(--line);box-shadow:0 30px 60px -30px #000}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:20px;background:var(--deep);z-index:-1}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;color:var(--ink);font-family:inherit}
+.btn.main{background:var(--green);border-color:var(--green);color:#fff}
+.btn:hover{border-color:var(--sage)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
+.contactline{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--mute)}
+.contactline b{color:var(--ink);font-weight:500;white-space:nowrap}
+.sechead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:32px}
+.sechead p{max-width:36em}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.facts{display:grid;gap:14px;align-content:start;margin:0}
+.facts div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.facts dt{color:var(--mute)}
+.facts dd{margin:0;text-align:right;font-weight:500}
+.jobs{border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.job time{color:var(--mute);font-size:15px;white-space:nowrap}
+.job h3 small{display:block;font-family:Inter,sans-serif;font-size:15px;font-weight:500;color:var(--green);letter-spacing:0;margin-top:6px}
+.job p{margin-top:10px;color:#d6e1d9;max-width:62em}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.skills h3{margin-bottom:12px;color:var(--sage);font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px}
+.music{background:linear-gradient(180deg,var(--bg) 0%,#0a120e 100%)}
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:48px}
+.tl img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
+.tl .t{display:grid;gap:16px}
+.covers{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.covers figure{flex:0 0 clamp(170px,22vw,240px);margin:0;scroll-snap-align:start}
+.covers img{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:0 10px 30px -12px #000}
+.covers figcaption{margin-top:10px;font-size:15px}
+.covers figcaption span{display:block;color:var(--mute);font-size:14px}
+.ctrl{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.ctrl button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:18px;cursor:pointer}
+.past{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:40px}
+.past div{border-top:1px solid var(--line);padding-top:18px}
+.past small{display:block;color:var(--green);font-weight:600;font-size:14px;margin:6px 0 8px}
+.past p{color:#d6e1d9}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.proj{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px;text-decoration:none;transition:border-color .2s}
+.proj:hover{border-color:var(--green)}
+.proj .tag{font-size:13px;color:var(--sage)}
+.proj p{color:#d0dcd3;font-size:15px}
+.coffee{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gallery img{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%}
+.contact{background:var(--deep);color:#fff}
+.contact h2{font-size:clamp(40px,7vw,84px)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:32px}
+.cgrid .rows{display:grid;gap:4px;align-content:start}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff33;text-decoration:none;font-size:17px}
+.crow b{font-weight:600;white-space:nowrap}
+.crow span{opacity:.88;overflow-wrap:anywhere;text-align:right}
+.crow:hover span{opacity:1;text-decoration:underline}
+.contact .btn{background:#fff;color:#0f2a1b;border-color:#fff}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:#ffffffaa}
+#copied{min-height:1.4em;font-size:15px}
+footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){.hero .wrap,.about,.tl,.coffee,.cgrid{grid-template-columns:1fr}.photo{max-width:420px;margin-right:18px}}
+@media(max-width:600px){.job{grid-template-columns:1fr}nav .links{overflow-x:auto;width:100%;gap:16px}nav .links a{flex:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.proj{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#music">Music</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="txt">
+    <div class="roles"><span>Computer Engineering, TED University</span><span>Game developer</span><span>Guitarist &amp; composer</span></div>
+    <h1>Onur <span>Kaya</span></h1>
+    <p class="big">Game developer and musician based in Ankara. I build games in Unity and compose, arrange and release music.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:onurky2003@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/onur-kaya-647542271/">LinkedIn</a>
+      <a class="btn" href="https://github.com/mooringaa">GitHub</a>
+      <a class="btn" href="https://www.instagram.com/mooringaa/">Instagram</a>
+    </div>
+    <div class="contactline"><span>Email <b>onurky2003@gmail.com</b></span><span>Phone <b>+90 543 715 2760</b></span></div>
+  </div>
+  <div class="photo"><img src="img/portrait.jpg" alt="Portrait of Onur Kaya"></div>
+</div></header>
+
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2 style="margin-bottom:20px">About</h2>
+    <p class="big">A lifelong gamer turned game developer. I gained hands-on experience in a game studio at METU Technopark, and running a business and playing in bands shaped how I work: disciplined, creative and team-minded.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Education</dt><dd>Computer Engineering, TED University</dd></div>
+    <div><dt>Focus</dt><dd>Game development, Unity</dd></div>
+    <div><dt>Music</dt><dd>Terralogic</dd></div>
+    <div><dt>Languages</dt><dd>English, Turkish, Russian</dd></div>
+  </dl>
+</div></section>
+
+<section class="band" id="work" style="background:var(--bg2)"><div class="wrap">
+  <div class="sechead"><h2>Experience</h2></div>
+  <div class="jobs" id="jobs"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="sechead"><h2>Skills</h2></div>
+  <div class="skills" id="skillgrid"></div>
+</div></section>
+
+<section class="band music" id="music"><div class="wrap">
+  <div class="tl">
+    <img src="img/terralogic.jpg" alt="Terralogic artwork: a fractured head in a starfield">
+    <div class="t">
+      <h2>Music</h2>
+      <p class="big">Member of Terralogic. I compose and arrange, edit video and handle publishing and the band's social media.</p>
+      <div class="cta">
+        <a class="btn main" href="https://www.instagram.com/terralogicband/">@terralogicband</a>
+        <a class="btn" href="https://soundcloud.com/mooringaa">SoundCloud</a>
+      </div>
+    </div>
+  </div>
+  <h3 style="margin-bottom:16px">Releases</h3>
+  <div class="covers" id="covers"></div>
+  <div class="ctrl"><button id="prev" aria-label="Previous covers">←</button><button id="next" aria-label="Next covers">→</button></div>
+  <div class="past">
+    <div><h3>Thy Pallor</h3><small>Former guitarist</small><p>Songwriting, recording and live shows, including a concert in Istanbul.</p></div>
+    <div><h3>Cursed in Eternity</h3><small>Former guitarist</small><p>Songwriting and arranging; together with Thy Pallor, 40+ songs between 2021 and 2025.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="projects" style="background:var(--bg2)"><div class="wrap">
+  <div class="sechead"><h2>Projects</h2><p class="muted">More on <a href="https://github.com/mooringaa">github.com/mooringaa</a>.</p></div>
+  <div class="projects" id="projgrid"></div>
+</div></section>
+
+<section class="band"><div class="wrap coffee">
+  <div>
+    <h2 style="margin-bottom:16px">Coffeelin</h2>
+    <p class="big">Owner of Coffeelin Dessert &amp; Coffee House from 2024 to January 2026, now a part-time barista. Responsible for operations, social media and promotions.</p>
+  </div>
+  <div class="gallery">
+    <img src="img/coffee-DSCF3374.jpg" alt="Coffeelin interior with pastry counter">
+    <img src="img/coffee-DSCF3392.jpg" alt="Barista tamping espresso">
+    <img src="img/coffee-DSCF3423.jpg" alt="Espresso with white flowers and coffee beans">
+    <img src="img/coffee-DSCF3467.jpg" alt="Iced coffee in a crystal glass">
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <div class="cgrid">
+    <div class="rows">
+      <a class="crow" href="mailto:onurky2003@gmail.com"><b>Email</b><span>onurky2003@gmail.com</span></a>
+      <a class="crow" href="tel:+905437152760"><b>Phone</b><span>+90 543 715 2760</span></a>
+      <a class="crow" href="https://www.linkedin.com/in/onur-kaya-647542271/"><b>LinkedIn</b><span>onur-kaya-647542271</span></a>
+      <div class="cta" style="margin-top:16px"><button class="btn" id="copyMail">Copy email</button><button class="btn ghost" id="copyPhone">Copy phone</button></div>
+      <p id="copied" aria-live="polite"></p>
+    </div>
+    <div class="rows" id="socials"></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Onur Kaya · Ankara</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jobs=[
+ ['Aug 2025 – Sep 2025','Mobile Game Development Intern','Frantic Games, ODTÜ Teknokent','Built a top-down shooter in Unity from scratch, covering gameplay, enemy wave systems and UI.'],
+ ['Jun 2024 – Present','Owner, then part-time barista','Coffeelin Dessert & Coffee House','Ran the café until January 2026, including operations, social media and promotions.'],
+ ['Jul 2024 – Oct 2024','Team Member','Jersey Mike\'s Subs, Rhode Island, USA','Customer service and shift coordination.'],
+ ['Jun 2024 – Jul 2024','Waiter','Stoneacre Brasserie','Customer service in a fast-paced team.'],
+ ['Aug 2021 – Feb 2025','Guitarist','Thy Pallor & Cursed in Eternity','Composed and arranged 40+ songs and grew the bands\' monthly listeners by more than 500%.']
+];
+document.getElementById('jobs').innerHTML=jobs.map(([t,r,c,d])=>`<article class="job"><time>${esc(t)}</time><div><h3>${esc(r)}<small>${esc(c)}</small></h3><p>${esc(d)}</p></div></article>`).join('');
+
+const skills=[
+ ['Development',['Unity','Java','C','MySQL (basics)']],
+ ['Music',['Composing','Arranging','Guitar','Music publishing','Logic Pro','FL Studio']],
+ ['Media',['Video editing','Adobe Premiere Pro','Canva','Social media management']],
+ ['Languages',['English','Turkish','Russian']]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const covers=[
+ ['terra.jpg','TERRA','Terralogic · single'],
+ ['subsurface.jpg','Subsurface','Terralogic'],
+ ['resonanzfeld-1.jpg','Resonanzfeld vol. 1','Terralogic'],
+ ['resonanzfeld-2.jpg','Resonanzfeld vol. 2','Terralogic'],
+ ['into-the-fragments.jpg','Into the Fragments','Onur Kaya · solo']
+];
+const cv=document.getElementById('covers');
+cv.innerHTML=covers.map(([f,t,s])=>`<figure><img src="img/${esc(f)}" alt="${esc(t)} cover art" loading="lazy"><figcaption>${esc(t)}<span>${esc(s)}</span></figcaption></figure>`).join('');
+const step=d=>cv.scrollBy({left:d*(cv.firstElementChild?.offsetWidth||220)*1.1,behavior:'smooth'});
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+cv.tabIndex=0;cv.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const projects=[
+ ['KartTakvim','iOS · SwiftUI','Credit card payment reminders with notifications and home and lock screen widgets.','https://github.com/mooringaa/KartTakvim'],
+ ['FranticInternshipProject','Unity · C#','Top-down shooter built during the Frantic Games internship.','https://github.com/mooringaa/FranticInternshipProject'],
+ ['neuralid-website','Web','Website repository for the NeuralID project.','https://github.com/mooringaa/neuralid-website'],
+ ['coffeelin','Web','Repository for Coffeelin.','https://github.com/mooringaa/coffeelin']
+];
+document.getElementById('projgrid').innerHTML=projects.map(([n,t,d,u])=>`<a class="proj" href="${esc(u)}"><span class="tag">${esc(t)}</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a>`).join('');
+
+const socials=[
+ ['Instagram','@mooringaa','https://www.instagram.com/mooringaa/'],
+ ['GitHub','mooringaa','https://github.com/mooringaa'],
+ ['SoundCloud','mooringaa','https://soundcloud.com/mooringaa'],
+ ['Bandcamp','mooringaa','https://bandcamp.com/mooringaa'],
+ ['Terralogic','@terralogicband','https://www.instagram.com/terralogicband/']
+];
+document.getElementById('socials').innerHTML=socials.map(([n,h,u])=>`<a class="crow" href="${esc(u)}"><b>${esc(n)}</b><span>${esc(h)}</span></a>`).join('');
+
+const msg=document.getElementById('copied');
+const copy=async(txt,label)=>{try{await navigator.clipboard.writeText(txt);msg.textContent=label+' copied: '+txt}catch(e){msg.textContent=txt}};
+document.getElementById('copyMail').addEventListener('click',()=>copy('onurky2003@gmail.com','Email'));
+document.getElementById('copyPhone').addEventListener('click',()=>copy('+90 543 715 2760','Phone'));
+}
+</script>
+</body>
+</html>
