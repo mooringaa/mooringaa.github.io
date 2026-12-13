@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE a game developer and musician's personal site: calm, confident, professional
+/* VOICE a computer engineer and musician's personal site: calm, confident, professional
    IDEA liner notes for a record: a portrait, credits, cover art, contact
    PICTURE the framed portrait beside the name; the covers as a wall in the music band
    COLOUR one night palette: green-black ground, bone text, forest green for names and actions, pale sage support
@@ -81,7 +81,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .sc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
 .sc .t{display:grid;gap:16px}
 .player{width:100%;height:340px;border:0;border-radius:14px;background:var(--bg2)}
-.tracks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.tracks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:40px}
 @media(max-width:700px){.tracks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .track{display:grid;gap:8px;text-decoration:none}
 .track img,.track .noart{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%;border:1px solid var(--line)}
@@ -120,13 +120,13 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#soundcloud">SoundCloud</a><a href="#music">Terralogic</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#soundcloud">Music</a><a href="#music">Bands</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero"><div class="wrap">
   <div class="txt">
-    <div class="roles"><span>Computer Engineering, TED University</span><span>Game developer</span><span>Guitarist &amp; composer</span></div>
+    <div class="roles"><span>Computer Engineering, TED University</span><span>Software &amp; IT</span><span>Musician</span></div>
     <h1>Onur <span>Kaya</span></h1>
-    <p class="big">Game developer and musician based in Ankara. I build games in Unity and compose, arrange and release music.</p>
+    <p class="big">Computer engineer and musician based in Ankara. I build apps for real problems, ran my own coffee shop, and write and release electronic music.</p>
     <div class="cta">
       <a class="btn main" href="mailto:onurky2003@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/onur-kaya-647542271/">LinkedIn</a>
@@ -141,13 +141,13 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="about"><div class="wrap about">
   <div>
     <h2 style="margin-bottom:20px">About</h2>
-    <p class="big">A lifelong gamer turned game developer. I gained hands-on experience at a game studio and a solar-tech startup in Ankara, and running a business and playing in bands shaped how I work: disciplined, creative and team-minded.</p>
+    <p class="big">I graduate in Computer Engineering from TED University in January 2027 and I'm ready to start full-time. At 21 I opened a coffee shop, which taught me to own problems end to end and stay calm with customers. I've interned in game development and product analysis, and I build my own tools, like the point-of-sale app my café runs on.</p>
   </div>
   <dl class="facts">
-    <div><dt>Education</dt><dd>Computer Engineering, TED University</dd></div>
-    <div><dt>Focus</dt><dd>Game development, Unity</dd></div>
-    <div><dt>Music</dt><dd>Terralogic</dd></div>
-    <div><dt>Languages</dt><dd>English, Turkish, Russian</dd></div>
+    <div><dt>Education</dt><dd>B.Sc. Computer Engineering, TED University (Jan 2027)</dd></div>
+    <div><dt>Based in</dt><dd>Ankara, Türkiye</dd></div>
+    <div><dt>Music</dt><dd>Solo · Terralogic</dd></div>
+    <div><dt>Languages</dt><dd>Turkish (native), English (advanced), Russian</dd></div>
   </dl>
 </div></section>
 
@@ -163,11 +163,11 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 
 <section class="band" id="soundcloud"><div class="wrap sc">
   <div class="t">
-    <h2>SoundCloud</h2>
-    <p class="big">My solo work as mooringaa: compositions, arrangements and experiments, written, recorded and released independently.</p>
+    <h2>Solo music</h2>
+    <p class="big">Electronic music I write, produce and release on my own with synthesizers and Logic Pro, out on all major streaming platforms. The newest track is <i>we are eleven.</i></p>
     <div class="cta"><a class="btn main" href="https://soundcloud.com/mooringaa">Listen on SoundCloud</a></div>
   </div>
-  <iframe class="player" title="mooringaa on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/mooringaa&amp;color=%233e9b5f&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;visual=false"></iframe>
+  <iframe class="player" title="we are eleven. by Onur Kaya on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/mooringaa/we-are-eleven&amp;color=%233e9b5f&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;visual=false"></iframe>
 </div><div class="wrap tracks" id="tracks"></div></section>
 
 <section class="band music" id="music"><div class="wrap">
@@ -198,7 +198,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band"><div class="wrap coffee">
   <div>
     <h2 style="margin-bottom:16px">Coffeelin</h2>
-    <p class="big">Owner of Coffeelin Dessert &amp; Coffee House from 2024 to January 2026, now a part-time barista. Responsible for operations, social media and promotions.</p>
+    <p class="big">I founded Coffeelin Dessert &amp; Coffee House in 2024 and ran it until January 2026; I still work there as a part-time barista. I handled operations, suppliers and customers, ran social media and promotions, built the website and wrote FöyPlus, the app the café runs on.</p>
   </div>
   <div class="gallery">
     <img src="img/coffee-DSCF3374.jpg" alt="Coffeelin interior with pastry counter">
@@ -228,21 +228,18 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jobs=[
- ['Aug 2026 – Sep 2026','Software Intern','Alrod Group A.Ş. (Eyerod), Ankara','Benchmarked an AI and drone-based solar analytics platform against PlanRadar and designed Figma prototypes for four field-operations modules.'],
- ['Aug 2025 – Sep 2025','Mobile Game Development Intern','Frantic Games, ODTÜ Teknokent','Built a top-down shooter in Unity from scratch, covering gameplay, enemy wave systems and UI.'],
- ['Jun 2024 – Present','Owner, then part-time barista','Coffeelin Dessert & Coffee House','Ran the café until January 2026, including operations, social media and promotions.'],
- ['Jul 2024 – Oct 2024','Team Member','Jersey Mike\'s Subs, Rhode Island, USA','Customer service and shift coordination.'],
- ['Jun 2024 – Jul 2024','Waiter','Stoneacre Brasserie','Customer service in a fast-paced team.'],
- ['Aug 2021 – Feb 2025','Guitarist','Thy Pallor & Cursed in Eternity','Composed and arranged 40+ songs and grew the bands\' monthly listeners by more than 500%.']
+ ['Aug 2026 – Sep 2026','Software & Product Intern','Alrod Group A.Ş. (Eyerod), Ankara','Evaluated the company\'s AI and drone-based analytics platform, benchmarked it against PlanRadar, proposed new workflows for four modules and documented the findings for developers and business stakeholders.'],
+ ['Aug 2025 – Sep 2025','Mobile Game Development Intern','Frantic Games, METU Technopark','Built a top-down shooter in Unity and C# from scratch with a ScriptableObject-based architecture, wave spawner, HUD and game screens, working in daily stand-ups and code reviews.'],
+ ['Jun 2024 – Present','Founder & Owner, then part-time barista','Coffeelin Dessert & Coffee House, Ankara','Founded and ran the shop until January 2026: daily operations, suppliers and customers, social media, promotions and the website.'],
+ ['Jun 2024 – Oct 2024','Team Member & Waiter','Jersey Mike\'s Subs & Stoneacre Brasserie, Rhode Island, USA','Work and Travel program. Organized and shared out tasks across the team during shifts without a manager.']
 ];
 document.getElementById('jobs').innerHTML=jobs.map(([t,r,c,d])=>`<article class="job"><time>${esc(t)}</time><div><h3>${esc(r)}<small>${esc(c)}</small></h3><p>${esc(d)}</p></div></article>`).join('');
 
 const skills=[
- ['Development',['Unity','Java','C','MySQL (basics)']],
- ['Product & design',['Figma','UI/UX prototyping','Competitive analysis']],
- ['Music',['Composing','Arranging','Guitar','Music publishing','Logic Pro','FL Studio']],
- ['Media',['Video editing','Adobe Premiere Pro','Canva','Social media management']],
- ['Languages',['English','Turkish','Russian']]
+ ['Technical',['Java','C','C#','Swift','TypeScript','JavaScript','HTML/CSS','MySQL','Supabase','Git/GitHub','Unity','Xcode']],
+ ['Professional',['Customer service','Team leadership','Business operations','Social media management']],
+ ['Creative tools',['Logic Pro','Synthesizers','Adobe Premiere Pro','Canva']],
+ ['Certifications',['HKUST Software Engineering series (Coursera, 2025)','Intro to Information Technologies (BTK Akademi)','Python Programming 1 (Bilgeİş)','Prompt Engineering with LLMs (Hepsiburada)']]
 ];
 document.getElementById('skillgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 
@@ -252,13 +249,19 @@ const covers=[
  ['resonanzfeld-1.jpg','Resonanzfeld vol. 1','Terralogic'],
  ['resonanzfeld-2.jpg','Resonanzfeld vol. 2','Terralogic']
 ];
+const art=id=>`https://i1.sndcdn.com/artworks-${id}-t500x500.jpg`;
 const tracks=[
- ['sc-redline.jpg','Redline','mooringaa'],
- ['sc-who-is-listening.jpg','who is listening?','mooringaa'],
- ['','Kinetic Flora','mooringaa'],
- ['into-the-fragments.jpg','Into the Fragments','Onur Kaya · solo release']
+ [art('TKa1byogUzoUtEMy-L2dcVQ'),'we are eleven.','Dec 2026 · newest','we-are-eleven'],
+ [art('J60h1H6WoU9mTey6-ryS2XQ'),'Instructional Film (Do Not Watch After Dark)','Dec 2026','instructional-film-do-not'],
+ [art('TwXvxhgiacqdQPBk-Zi5pTw'),'paper lanterns','Dec 2026','paper-lanterns-1'],
+ [art('CoFV3sGcrM50Xxnx-3sSOfA'),'Low Tide','Dec 2026','low-tide'],
+ [art('lzWWjnVzeTIO1Coi-UhWzVw'),'Kinetic Flora','Nov 2026','kinetic-flora'],
+ [art('qQr22MAc9xpKz4F3-LQ16ag'),'MT320','Nov 2026','mt320'],
+ ['img/into-the-fragments.jpg','Into the Fragments','Nov 2026','into-the-fragments'],
+ ['img/sc-redline.jpg','redline','Aug 2026','redline'],
+ ['img/sc-who-is-listening.jpg','who is listening?','Aug 2026','who-is-listening']
 ];
-document.getElementById('tracks').innerHTML=tracks.map(([f,t,s])=>`<a class="track" href="https://soundcloud.com/mooringaa">${f?`<img src="img/${esc(f)}" alt="${esc(t)} cover art" loading="lazy">`:`<div class="noart">${esc(t)}</div>`}<div><b>${esc(t)}</b><br><span>${esc(s)}</span></div></a>`).join('');
+document.getElementById('tracks').innerHTML=tracks.map(([f,t,s,u])=>`<a class="track" href="https://soundcloud.com/mooringaa/${esc(u)}"><img src="${esc(f)}" alt="${esc(t)} cover art" loading="lazy"><div><b>${esc(t)}</b><br><span>${esc(s)}</span></div></a>`).join('');
 const cv=document.getElementById('covers');
 cv.innerHTML=covers.map(([f,t,s])=>`<figure><img src="img/${esc(f)}" alt="${esc(t)} cover art" loading="lazy"><figcaption>${esc(t)}<span>${esc(s)}</span></figcaption></figure>`).join('');
 const step=d=>cv.scrollBy({left:d*(cv.firstElementChild?.offsetWidth||220)*1.1,behavior:'smooth'});
@@ -267,17 +270,19 @@ document.getElementById('next').addEventListener('click',()=>step(1));
 cv.tabIndex=0;cv.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 const projects=[
- ['KartTakvim','iOS · SwiftUI','Credit card payment reminders with notifications and home and lock screen widgets.','https://github.com/mooringaa/KartTakvim'],
- ['FranticInternshipProject','Unity · C#','Top-down shooter built during the Frantic Games internship.','https://github.com/mooringaa/FranticInternshipProject'],
- ['neuralid-website','Web','Website repository for the NeuralID project.','https://github.com/mooringaa/neuralid-website'],
- ['coffeelin','Web','Repository for Coffeelin.','https://github.com/mooringaa/coffeelin']
+ ['FöyPlus','JavaScript · PWA · Supabase','Point-of-sale, stock and profitability app for cafés. Runs on Android and desktop with shared data, deducts stock from recipes, works offline and syncs later, with a QR menu, loyalty program and daily reports.','https://github.com/mooringaa/foyplus'],
+ ['your-trip-planner','JavaScript','Browser-based trip planner for building day-by-day trips with a map and budget tracking.','https://github.com/mooringaa/your-trip-planner'],
+ ['KartTakvim','iOS · Swift','Reminds you of credit card due dates with local notifications; up to 10 cards, in Turkish and English.','https://github.com/mooringaa/KartTakvim'],
+ ['NeuralID','Java · TypeScript','Worked on the project\'s Java application and website.','https://github.com/mooringaa/neuralid'],
+ ['Frantic internship project','Unity · C#','Top-down shooter built from scratch: closest-target shooting, ragdoll physics, wave management and ScriptableObject data.','https://github.com/mooringaa/FranticInternshipProject'],
+ ['Coffeelin website','HTML/CSS','Official website of my coffee shop in Emek, Çankaya.','https://github.com/mooringaa/coffeelin']
 ];
 document.getElementById('projgrid').innerHTML=projects.map(([n,t,d,u])=>`<a class="proj" href="${esc(u)}"><span class="tag">${esc(t)}</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a>`).join('');
 
 const socials=[
  ['Instagram','@mooringaa','https://www.instagram.com/mooringaa/'],
  ['GitHub','mooringaa','https://github.com/mooringaa'],
- ['SoundCloud','mooringaa','https://soundcloud.com/mooringaa'],
+ ['SoundCloud','Onur Kaya','https://soundcloud.com/mooringaa'],
  ['Bandcamp','mooringaa','https://bandcamp.com/mooringaa'],
  ['Terralogic','@terralogicband','https://www.instagram.com/terralogicband/']
 ];
