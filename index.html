@@ -116,11 +116,55 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:860px){.hero .wrap,.about,.tl,.coffee,.cgrid{grid-template-columns:1fr}.photo{max-width:420px;margin-right:18px}}
 @media(max-width:600px){.job{grid-template-columns:1fr}nav .links{overflow-x:auto;width:100%;gap:16px}nav .links a{flex:none}}
+.nid{background:var(--bg2);border-block:1px solid var(--line)}
+.nid .wrap>*+*{margin-top:clamp(48px,6vw,80px)}
+.nid h3{font-size:clamp(23px,2.4vw,28px);margin-bottom:12px}
+.nid-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center}
+.nid-intro .t{display:grid;gap:18px}
+.nid h2{font-size:clamp(44px,6.4vw,76px)}
+.nid figure{margin:0}
+.nid figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.nid figcaption{margin-top:12px;font-size:15px;color:#d6e1d9}
+.nid figcaption b{display:block;color:var(--ink);font-size:17px;font-weight:600}
+.nid .lede{max-width:44em;color:#d6e1d9}
+.roll{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,28px);margin-top:24px}
+.roll svg{display:block;width:100%;height:auto;margin-top:18px}
+.rollbar{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.rollbar label{font-size:16px}
+.rollbar label b{color:var(--sage);white-space:nowrap}
+.rollbar input{flex:1 1 220px;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid #4a6b55;background:var(--bg2);color:var(--ink);font:inherit}
+.rollbar input:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
+.roll p{margin-top:16px;color:#d6e1d9;min-height:3.2em}
+.roll .lane{stroke:var(--line)}
+.roll text{font:600 13px Inter,sans-serif;fill:var(--mute)}
+.roll .ghost{fill:none;stroke:#4a6b55;stroke-dasharray:3 4}
+.roll .k1{fill:var(--sage)}.roll .k2{fill:var(--green)}
+.roll text.on1{fill:#0b100d}.roll text.on2{fill:#fff}
+@media(hover:none) and (pointer:coarse){.rollwrap{display:none}}
+.flow{list-style:none;counter-reset:f;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px 32px}
+.flow li{counter-increment:f;border-top:2px solid var(--green);padding-top:14px;color:#d6e1d9}
+.flow b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+.flow b::before{content:counter(f) ". ";color:var(--green)}
+.weights{display:grid;grid-template-columns:20fr 25fr 15fr 10fr 10fr 10fr 10fr;gap:3px;margin:24px 0 0;padding:0;list-style:none}
+.weights li{background:var(--deep);padding:14px 10px;font-size:14px;line-height:1.3}
+.weights li:first-child{border-radius:10px 0 0 10px}.weights li:last-child{border-radius:0 10px 10px 0}
+.weights li.mine{background:#2f7d4b}
+.weights b{display:block;font-size:20px;font-family:"Chakra Petch",Inter,sans-serif}
+.note{font-size:15px;color:var(--mute);margin-top:12px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.shots img{aspect-ratio:960/786;object-fit:cover;object-position:top}
+.did{margin:40px 0 0;border-top:1px solid var(--line)}
+.did div{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:6px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
+.did dt{font-weight:600}
+.did dd{margin:0;color:#d6e1d9;max-width:62em}
+.nid-end{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px clamp(24px,5vw,64px)}
+.nid-end p{color:#d6e1d9}
+@media(max-width:860px){.nid-intro{grid-template-columns:1fr}.shots{grid-template-columns:1fr;max-width:520px}.weights{grid-template-columns:1fr}.weights li{display:flex;justify-content:space-between;align-items:center;border-radius:0!important;font-size:15px}.weights b{order:2}.did div{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.proj{transition:none}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#soundcloud">Music</a><a href="#music">Bands</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#neuralid">NeuralID</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#soundcloud">Music</a><a href="#music">Bands</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero"><div class="wrap">
   <div class="txt">
@@ -151,12 +195,88 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   </dl>
 </div></section>
 
-<section class="band" id="work" style="background:var(--bg2)"><div class="wrap">
+<section class="band nid" id="neuralid"><div class="wrap">
+  <div class="nid-intro">
+    <div class="t">
+      <h2>NeuralID</h2>
+      <p class="big">My graduation project at TED University. A correct password doesn't prove that the right person typed it, so NeuralID also looks at how it was typed: it learns your keyboard and mouse habits and checks later sessions against them.</p>
+      <p class="muted">Built by a team of four. It runs in an ordinary browser, with no camera or extra hardware.</p>
+      <div class="cta">
+        <a class="btn main" href="https://neuralid.onrender.com/?lang=en">Open NeuralID</a>
+        <a class="btn" href="https://neuralid.onrender.com/test?demo=1&amp;lang=en">Try demo mode</a>
+        <a class="btn" href="https://github.com/elfcetin/neuralid">Source code</a>
+      </div>
+      <p class="muted" style="font-size:15px">Taking the test needs a computer. The server sleeps when idle, so the first load can take about a minute.</p>
+    </div>
+    <figure><img src="img/neuralid-site.webp" width="1920" height="1140" alt="NeuralID home page with the headline Create your behavioural signature"></figure>
+  </div>
+
+  <div class="rollwrap">
+    <h3>See your own typing rhythm</h3>
+    <p class="lede">Type the phrase twice. Each key becomes a note: its length is how long you held the key, and the spaces are the time between keys. These timings are the kind of thing NeuralID measures.</p>
+    <div class="roll">
+      <div class="rollbar"><label for="rollIn">Type <b>the old harbour</b></label><input id="rollIn" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="btn" id="rollReset" type="button">Clear</button></div>
+      <svg id="rollSvg" viewBox="0 0 1000 250" role="img" aria-label="Piano roll of your key presses"></svg>
+      <p id="rollMsg" aria-live="polite">Click the box and type at your normal speed. The keys stay on this page and nothing is sent anywhere.</p>
+    </div>
+  </div>
+
+  <div>
+    <h3>How it decides</h3>
+    <ol class="flow">
+      <li><b>Record</b>A session is a sign-in and six short tests, about seven minutes in total.</li>
+      <li><b>Learn</b>The first five sessions become a personal profile for each test.</li>
+      <li><b>Compare</b>Later sessions are measured by how far they fall from that person's usual range.</li>
+      <li><b>Decide</b>A risk score from 0 to 1000: under 500 passes, from 500 it looks suspicious, from 800 it is rejected. The result comes with reasons.</li>
+    </ol>
+    <ul class="weights" aria-label="Weight of each part in the risk score">
+      <li><b>20%</b>Sign-in</li><li class="mine"><b>25%</b>Paragraph typing</li><li class="mine"><b>15%</b>Code entry</li><li><b>10%</b>Target clicking</li><li><b>10%</b>Slider</li><li><b>10%</b>Line tracing</li><li class="mine"><b>10%</b>Stroop</li>
+    </ul>
+    <p class="note">Base weight of each part in the risk score. I worked on the three brighter ones. Extra rules, such as pasted text or bot-like movement, can raise the score.</p>
+  </div>
+
+  <div>
+    <h3>What I built</h3>
+    <p class="lede">I worked across the Java backend, the React interface, the Python data tools and the deployment.</p>
+    <div class="shots">
+      <figure><img src="img/neuralid-para.webp" width="960" height="786" loading="lazy" alt="Paragraph typing test with one mistyped letter marked in red"><figcaption><b>Paragraph typing</b>I built the first version: a text chosen so that common letter pairs repeat, and the timing features taken from it. My teammate Zümra extended it.</figcaption></figure>
+      <figure><img src="img/neuralid-code.webp" width="960" height="786" loading="lazy" alt="Code entry test showing a six-digit code and a half-filled input"><figcaption><b>Code entry</b>Six-digit codes that show how you move along the number row, how you correct a digit and how long you wait before Enter.</figcaption></figure>
+      <figure><img src="img/neuralid-stroop.webp" width="960" height="786" loading="lazy" alt="Stroop test: the word RED written in blue, with a key for each colour"><figcaption><b>Stroop</b>Colour words in the wrong ink. It measures how much the conflict slows you down and how you react after a mistake.</figcaption></figure>
+    </div>
+    <dl class="did">
+      <div><dt>Result screen</dt><dd>Shows the score, risk and decision for every test in demo mode, so a result can be traced back to the test that caused it.</dd></div>
+      <div><dt>Backend</dt><dd>Task list, consistent error responses, abandoned sessions, and feature extraction that runs in the background after a session is submitted.</dd></div>
+      <div><dt>Simulated mouse users</dt><dd>Extended the team's test-data generator with mouse movement that speeds up, curves, overshoots and trembles, with different habits for each simulated person.</dd></div>
+      <div><dt>Putting it online</dt><dd>Packaged the interface and API as one Docker service on Render, connected to a PostgreSQL database on Neon.</dd></div>
+      <div><dt>Opening it to participants</dt><dd>Generated participant codes instead of names, a clear consent and privacy text, a check that stops phones and tablets, and public statistics that count real participants only.</dd></div>
+      <div><dt>English version</dt><dd>Interface, paragraph and Stroop test in English. Each account keeps one test language, so a profile never mixes two.</dd></div>
+      <div><dt>Testing and project page</dt><dd>Ran the team's test plan and recorded the results, and built a separate <a href="https://github.com/mooringaa/neuralid-website">project website</a> for the reports.</dd></div>
+    </dl>
+  </div>
+
+  <div class="nid-intro">
+    <div class="t">
+      <h3 style="margin:0">Inside the site</h3>
+      <p>The home page explains the study and shows live statistics. From there, a participant gives consent, gets a code, signs in and works through the tests one by one.</p>
+      <p>In normal use the session is only collected. Demo mode also shows the verdict: this example passes overall even though the sign-in looked unusual.</p>
+      <p>The team has its own analyst panel, where each session can be opened to see what raised its risk.</p>
+    </div>
+    <figure><img src="img/neuralid-result.webp" width="960" height="984" loading="lazy" style="max-width:520px;margin-inline:auto" alt="Demo result screen: identity verified, with a table of scores for each test"><figcaption style="text-align:center">Result screen with sample data</figcaption></figure>
+  </div>
+
+  <div class="nid-end">
+    <div><h3>Built with</h3><div class="chips"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Flyway</span><span>React</span><span>Vite</span><span>Python</span><span>Docker</span><span>Render</span><span>Neon</span></div></div>
+    <div><h3>Team</h3><p>Elif Çetin, İlhan Yusuf Güneş, Zümra Gönder and me. Supervised by Mehmet Evren Coşkun.</p></div>
+    <div><h3>Where it stands</h3><p>NeuralID is a research prototype. Our pilot is small, so we don't claim an accuracy figure.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
   <div class="sechead"><h2>Experience</h2></div>
   <div class="jobs" id="jobs"></div>
 </div></section>
 
-<section class="band" id="skills"><div class="wrap">
+<section class="band" id="skills" style="background:var(--bg2)"><div class="wrap">
   <div class="sechead"><h2>Skills</h2></div>
   <div class="skills" id="skillgrid"></div>
 </div></section>
@@ -273,7 +393,7 @@ const projects=[
  ['FöyPlus','JavaScript · PWA · Supabase','Point-of-sale, stock and profitability app for cafés. Runs on Android and desktop with shared data, deducts stock from recipes, works offline and syncs later, with a QR menu, loyalty program and daily reports.','https://github.com/mooringaa/foyplus'],
  ['your-trip-planner','JavaScript','Browser-based trip planner for building day-by-day trips with a map and budget tracking.','https://github.com/mooringaa/your-trip-planner'],
  ['KartTakvim','iOS · Swift','Reminds you of credit card due dates with local notifications; up to 10 cards, in Turkish and English.','https://github.com/mooringaa/KartTakvim'],
- ['NeuralID','Java · TypeScript','Worked on the project\'s Java application and website.','https://github.com/mooringaa/neuralid'],
+ ['NeuralID','Java · React · Python','Graduation project: checks who is typing from keyboard and mouse habits. The full story is further up this page.','#neuralid'],
  ['Frantic internship project','Unity · C#','Top-down shooter built from scratch: closest-target shooting, ragdoll physics, wave management and ScriptableObject data.','https://github.com/mooringaa/FranticInternshipProject'],
  ['Coffeelin website','HTML/CSS','Official website of my coffee shop in Emek, Çankaya.','https://github.com/mooringaa/coffeelin']
 ];
@@ -292,6 +412,70 @@ const msg=document.getElementById('copied');
 const copy=async(txt,label)=>{try{await navigator.clipboard.writeText(txt);msg.textContent=label+' copied: '+txt}catch(e){msg.textContent=txt}};
 document.getElementById('copyMail').addEventListener('click',()=>copy('onurky2003@gmail.com','Email'));
 document.getElementById('copyPhone').addEventListener('click',()=>copy('+90 543 715 2760','Phone'));
+}
+/* NeuralID typing demo: two takes of one phrase as a piano roll; lanes are keyboard rows */
+{
+const PH='the old harbour',inp=document.getElementById('rollIn'),svg=document.getElementById('rollSvg'),out=document.getElementById('rollMsg');
+const row=c=>c===' '?3:'qwertyuiop'.includes(c)?0:'asdfghjkl'.includes(c)?1:2;
+const X0=74,W=910,H=60,laneY=r=>5+r*H;
+let takes=[],cur=null;
+const show=c=>c===' '?'':c;
+function draw(){
+  let h=['Top row','Home row','Low row','Space'].map((n,r)=>`<text x="0" y="${laneY(r)+34}">${n}</text><line class="lane" x1="${X0}" x2="1000" y1="${laneY(r)+H}" y2="${laneY(r)+H}"/>`).join('');
+  const all=cur?[...takes,cur]:takes;
+  if(!all.length){
+    const st=W/PH.length;
+    h+=[...PH].map((c,i)=>`<rect class="ghost" x="${X0+i*st+4}" y="${laneY(row(c))+12}" width="${st*.6}" height="36" rx="5"/><text x="${X0+i*st+4+st*.3}" y="${laneY(row(c))+35}" text-anchor="middle">${show(c)}</text>`).join('');
+  }else{
+    const now=performance.now(),end=Math.max(1500,...all.map(t=>Math.max(...t.map(k=>(k.up??now)-t[0].down))));
+    all.forEach((t,n)=>t.forEach(k=>{
+      const x=X0+(k.down-t[0].down)/end*W,w=Math.max(4,((k.up??now)-k.down)/end*W),y=laneY(row(k.c))+(n?31:5);
+      h+=`<rect class="k${n+1}" x="${x}" y="${y}" width="${w}" height="24" rx="4"/>`;
+      if(w>13)h+=`<text class="on${n+1}" x="${x+w/2}" y="${y+17}" text-anchor="middle">${show(k.c)}</text>`;
+    }));
+  }
+  svg.innerHTML=h;
+}
+const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const gaps=t=>t.slice(1).map((k,i)=>k.down-t[i].down);
+const stats=t=>`keys held for ${Math.round(avg(t.map(k=>k.up-k.down)))} ms and ${Math.round(avg(gaps(t)))} ms from one key to the next, on average`;
+function finish(){
+  takes.push(cur);cur=null;inp.value='';
+  if(takes.length===1)out.textContent=`First take: ${stats(takes[0])}. Now type it once more.`;
+  else{
+    const a=gaps(takes[0]),b=gaps(takes[1]),d=Math.round(avg(a.map((g,i)=>Math.abs(g-b[i]))));
+    out.textContent=`Second take, in darker green: ${stats(takes[1])}. The time between the same two keys changed by ${d} ms on average. NeuralID uses five sessions to learn how much of that is normal for you.`;
+  }
+  draw();
+}
+inp.addEventListener('keydown',e=>{
+  if(e.key==='Tab'||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key.length>1&&e.key!=='Backspace')return;
+  e.preventDefault();
+  if(e.repeat)return;
+  if(takes.length===2){takes=[];cur=null}
+  const i=cur?cur.length:0,c=e.key.toLocaleLowerCase('en');
+  if(i>=PH.length)return;
+  if(c!==PH[i]){
+    cur=null;inp.value='';draw();
+    out.textContent=i?'That key was off, so this take starts again from the first letter.':'Start with the letter t.';
+    return;
+  }
+  (cur??=[]).push({c,code:e.code,down:performance.now()});
+  inp.value=PH.slice(0,i+1);draw();
+});
+/* some keyboards and drag-and-drop skip keydown: keep the box in step with the take */
+inp.addEventListener('input',()=>{inp.value=cur?PH.slice(0,cur.length):''});
+addEventListener('keyup',e=>{
+  if(!cur)return;
+  const k=cur.findLast(k=>k.code===e.code&&k.up===undefined);
+  if(!k)return;
+  k.up=performance.now();
+  if(cur.length===PH.length&&cur.every(k=>k.up!==undefined))finish();else draw();
+});
+inp.addEventListener('blur',()=>{if(cur){cur=null;inp.value='';draw();out.textContent='Take stopped. Click the box to start it again.'}});
+document.getElementById('rollReset').addEventListener('click',()=>{takes=[];cur=null;inp.value='';draw();out.textContent='Cleared. Type the phrase to start again.';inp.focus()});
+draw();
 }
 </script>
 </body>
