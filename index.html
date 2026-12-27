@@ -422,12 +422,12 @@ document.getElementById('tracks').innerHTML=tracks.map(([f,t,s,u])=>`<a class="t
 const cv=document.getElementById('covers');
 cv.innerHTML=covers.map(([f,t,s])=>`<figure><img src="img/${esc(f)}" alt="${esc(t)} cover art" loading="lazy"><figcaption>${esc(t)}<span>${esc(s)}</span></figcaption></figure>`).join('');
 const projects=[
- ['FöyPlus','JavaScript · PWA · Supabase (PostgreSQL)','Point-of-sale, stock and profitability app for cafés. Runs on Android and desktop with shared data, deducts stock from recipes, works offline and syncs later, with a QR menu, loyalty program and daily reports.','https://github.com/mooringaa/foyplus'],
- ['your-trip-planner','JavaScript','Browser-based trip planner for building day-by-day trips with a map and budget tracking.','https://github.com/mooringaa/your-trip-planner'],
- ['KartTakvim','iOS · Swift','Reminds you of credit card due dates with local notifications; up to 10 cards, in Turkish and English.','https://github.com/mooringaa/KartTakvim'],
  ['NeuralID','Java (Spring Boot) · PostgreSQL · React','Graduation project: checks who is typing from keyboard and mouse habits. The full story is further up this page.','#neuralid'],
  ['Frantic internship project','Unity · C#','Top-down shooter built from scratch: auto-targeting of the closest visible enemy, scaling enemy waves, XP and upgrades, and an event-driven architecture with ScriptableObject-based enemy data.','https://github.com/mooringaa/FranticInternshipProject'],
- ['Coffeelin website','HTML/CSS','Designed and launched the website for my coffee shop in Emek, Çankaya.','https://coffeelin.com.tr/']
+ ['FöyPlus','JavaScript · PWA · Supabase (PostgreSQL)','Point-of-sale, stock and profitability app for cafés. Runs on Android and desktop with shared data, deducts stock from recipes, works offline and syncs later, with a QR menu, loyalty program and daily reports.','https://github.com/mooringaa/foyplus'],
+ ['Coffeelin website','HTML/CSS','Designed and launched the website for my coffee shop in Emek, Çankaya.','https://coffeelin.com.tr/'],
+ ['KartTakvim','iOS · Swift','Reminds you of credit card due dates with local notifications; up to 10 cards, in Turkish and English.','https://github.com/mooringaa/KartTakvim'],
+ ['your-trip-planner','JavaScript','Browser-based trip planner for building day-by-day trips with a map and budget tracking.','https://github.com/mooringaa/your-trip-planner']
 ];
 document.getElementById('projgrid').innerHTML=projects.map(([n,t,d,u])=>`<a class="proj" href="${esc(u)}"><span class="tag">${esc(t)}</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a>`).join('');
 
