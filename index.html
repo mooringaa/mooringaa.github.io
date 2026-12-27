@@ -4,45 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Onur Kaya</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Anybody";src:url(fonts/anybody-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Anybody";src:url(fonts/anybody-latin.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* VOICE a computer engineer and musician's personal site: calm, confident, professional
    IDEA liner notes for a record: a portrait, credits, cover art, contact
    PICTURE the framed portrait beside the name; the covers as a wall in the music band
    COLOUR one night palette: green-black ground, bone text, forest green for names and actions, pale sage support
-   TYPE Chakra Petch (band lettering) + Inter
-   LAYOUT laptop: name and contact left, portrait right; phone: name, portrait, contact */
+   TYPE Anybody, set wide like a record sleeve + Instrument Sans, both served from /fonts
+   LAYOUT one four-column grid (halves or quarters, 32px gutters) for every section, all text left-aligned; phone: one column */
 :root{color-scheme:dark;--bg:#0b100d;--bg2:#121a15;--line:#24352a;--ink:#eef3ee;--mute:#a9bcae;--green:#3e9b5f;--deep:#1f5a37;--sage:#a9d8b6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.6vw,48px)}
-h3{font-size:20px}
+h1,h2,h3{font-family:Anybody,"Instrument Sans",sans-serif;line-height:1.08;font-stretch:125%;font-weight:700;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:18px;line-height:1.2}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+/* shared grid */
+.hero .wrap,.about,.nid-intro,.sc,.tl,.coffee,.cgrid,.projects,.past{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.jobs .job,.did div,.skills,.flow,.nid-end,.covers,.built{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .muted{color:var(--mute)}
 .big{font-size:clamp(18px,1.8vw,21px);line-height:1.55;color:#dfe8e1}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
-nav b{font-family:"Chakra Petch",Inter,sans-serif;font-size:18px;margin-right:auto}
+nav{padding-inline:max(5vw,16px);position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding-block:12px;flex-wrap:wrap}
+nav b{font-stretch:125%;font-family:Anybody,"Instrument Sans",sans-serif;font-size:18px;margin-right:auto}
 nav .links{display:flex;gap:20px}
 nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:var(--ink)}
-.hero{background:radial-gradient(110% 90% at 80% 30%,#163322 0%,var(--bg) 60%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.hero{padding-inline:max(5vw,16px);background:radial-gradient(110% 90% at 80% 30%,#163322 0%,var(--bg) 60%)}
+.hero .wrap{align-items:center;padding-block:clamp(40px,6vw,88px)}
 .hero .txt{display:flex;flex-direction:column;gap:22px}
-.hero h1{font-size:clamp(56px,9vw,116px);line-height:.92}
+.hero h1{font-size:clamp(52px,7.4vw,104px);line-height:.94;margin-left:-.04em}
 .hero h1 span{display:block;color:var(--green)}
 .roles{display:flex;flex-wrap:wrap;gap:8px}
 .roles span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--mute)}
-.photo{position:relative;isolation:isolate}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:20px;border:1px solid var(--line);box-shadow:0 30px 60px -30px #000}
+.photo{position:relative;isolation:isolate;margin-right:18px}
+.photo img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 35%;border-radius:20px;border:1px solid var(--line);box-shadow:0 30px 60px -30px #000}
 .photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:20px;background:var(--deep);z-index:-1}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;color:var(--ink);font-family:inherit}
@@ -51,77 +57,72 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
 .contactline{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--mute)}
 .contactline b{color:var(--ink);font-weight:500;white-space:nowrap}
-.sechead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:32px}
+.sechead{display:grid;gap:12px;margin-bottom:32px}
 .sechead p{max-width:36em}
-.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-.facts{display:grid;gap:14px;align-content:start;margin:0}
-.facts div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.facts{display:grid;align-content:start;margin:0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;border-bottom:1px solid var(--line);padding-block:12px}
 .facts dt{color:var(--mute)}
-.facts dd{margin:0;text-align:right;font-weight:500}
+.facts dd{margin:0;font-weight:500}
 .jobs{border-top:1px solid var(--line)}
-.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.job{padding:24px 0;border-bottom:1px solid var(--line)}
+.job>div,.did dd{grid-column:span 3}
 .job time{color:var(--mute);font-size:15px;white-space:nowrap}
-.job h3 small{display:block;font-family:Inter,sans-serif;font-size:15px;font-weight:500;color:var(--green);letter-spacing:0;margin-top:6px}
+.job h3 small{display:block;font-family:"Instrument Sans",sans-serif;font-size:15px;font-weight:500;color:var(--green);letter-spacing:0;margin-top:6px;line-height:1.4}
 .job p{margin-top:10px;color:#d6e1d9;max-width:62em}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
 .skills h3{margin-bottom:12px;color:var(--sage);font-size:18px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px}
 .music{background:linear-gradient(180deg,var(--bg) 0%,#0a120e 100%)}
-.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:48px}
+.tl{margin-bottom:56px}
 .tl img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
 .tl .t{display:grid;gap:16px}
-.covers{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
-.covers figure{flex:0 0 clamp(170px,22vw,240px);margin:0;scroll-snap-align:start}
+.covers figure{margin:0}
 .covers img{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:0 10px 30px -12px #000}
 .covers figcaption{margin-top:10px;font-size:15px}
 .covers figcaption span{display:block;color:var(--mute);font-size:14px}
-.ctrl{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
-.ctrl button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:18px;cursor:pointer}
-.sc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
 .sc .t{display:grid;gap:16px}
-.player{width:100%;height:340px;border:0;border-radius:14px;background:var(--bg2)}
-.tracks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:40px}
-@media(max-width:700px){.tracks{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.track{display:grid;gap:8px;text-decoration:none}
+.player{width:100%;height:450px;border:0;border-radius:14px;background:var(--bg2)}
+.tracks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px}
+.ep{list-style:none;counter-reset:e;margin:0;padding:0;border-top:1px solid var(--line)}
+.ep a{counter-increment:e;display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
+.ep a::before{content:counter(e);color:var(--green);width:1em;flex:none}
+.ep a:hover{color:var(--sage)}
+.singles{margin-block:56px 20px}
+.track{display:grid;gap:10px;align-content:start;text-decoration:none}
 .track img,.track .noart{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%;border:1px solid var(--line)}
-.track .noart{display:grid;place-items:center;background:linear-gradient(135deg,var(--deep),#0d1f15);font-family:"Chakra Petch",Inter,sans-serif;font-size:22px;text-align:center;padding:12px}
+.track .noart{display:grid;place-items:center;background:linear-gradient(135deg,var(--deep),#0d1f15);font-family:Anybody,"Instrument Sans",sans-serif;font-size:22px;text-align:center;padding:12px}
 .track b{font-weight:600}
 .track span{color:var(--mute);font-size:14px}
 .track:hover img,.track:hover .noart{border-color:var(--green)}
-@media(max-width:860px){.sc{grid-template-columns:1fr}}
-.past{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:40px}
+.past{margin-top:56px}
 .past div{border-top:1px solid var(--line);padding-top:18px}
 .past small{display:block;color:var(--green);font-weight:600;font-size:14px;margin:6px 0 8px}
 .past p{color:#d6e1d9}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
-.proj{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px;text-decoration:none;transition:border-color .2s}
+.proj{border-top:1px solid var(--line);padding:18px 0 14px;display:grid;gap:8px;align-content:start;text-decoration:none}
 .proj:hover{border-color:var(--green)}
+.proj:hover h3{color:var(--sage)}
 .proj .tag{font-size:13px;color:var(--sage)}
 .proj p{color:#d0dcd3;font-size:15px}
-.coffee{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .gallery img{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%}
 .contact{background:var(--deep);color:#fff}
 .contact h2{font-size:clamp(40px,7vw,84px)}
-.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:32px}
+.cgrid{margin-top:32px}
 .cgrid .rows{display:grid;gap:4px;align-content:start}
-.crow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff33;text-decoration:none;font-size:17px}
+.crow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding:14px 0;border-bottom:1px solid #ffffff33;text-decoration:none;font-size:17px}
 .crow b{font-weight:600;white-space:nowrap}
-.crow span{opacity:.88;overflow-wrap:anywhere;text-align:right}
+.crow span{opacity:.88;overflow-wrap:anywhere}
 .crow:hover span{opacity:1;text-decoration:underline}
 .contact .btn{background:#fff;color:#0f2a1b;border-color:#fff}
 .contact .btn.ghost{background:transparent;color:#fff;border-color:#ffffffaa}
 #copied{min-height:1.4em;font-size:15px}
 footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:860px){.hero .wrap,.about,.tl,.coffee,.cgrid{grid-template-columns:1fr}.photo{max-width:420px;margin-right:18px}}
-@media(max-width:600px){.job{grid-template-columns:1fr}nav .links{overflow-x:auto;width:100%;gap:16px}nav .links a{flex:none}}
+@media(max-width:600px){nav .links{overflow-x:auto;width:100%;gap:16px}nav .links a{flex:none}}
 .nid{background:var(--bg2);border-block:1px solid var(--line)}
 .nid .wrap>*+*{margin-top:clamp(48px,6vw,80px)}
-.nid h3{font-size:clamp(23px,2.4vw,28px);margin-bottom:12px}
-.nid-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center}
+.nid h3{font-size:clamp(20px,2vw,25px);margin-bottom:12px}
 .nid-intro .t{display:grid;gap:18px}
-.nid h2{font-size:clamp(44px,6.4vw,76px)}
+.nid h2{font-size:clamp(40px,5.6vw,72px);margin-left:-.03em}
 .nid figure{margin:0}
 .nid figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .nid figcaption{margin-top:12px;font-size:15px;color:#d6e1d9}
@@ -136,12 +137,12 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .rollbar input:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
 .roll p{margin-top:16px;color:#d6e1d9;min-height:3.2em}
 .roll .lane{stroke:var(--line)}
-.roll text{font:600 13px Inter,sans-serif;fill:var(--mute)}
+.roll text{font:600 13px "Instrument Sans",sans-serif;fill:var(--mute)}
 .roll .ghost{fill:none;stroke:#4a6b55;stroke-dasharray:3 4}
 .roll .k1{fill:var(--sage)}.roll .k2{fill:var(--green)}
 .roll text.on1{fill:#0b100d}.roll text.on2{fill:#fff}
 @media(hover:none) and (pointer:coarse){.rollwrap{display:none}}
-.flow{list-style:none;counter-reset:f;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px 32px}
+.flow{list-style:none;counter-reset:f;margin:24px 0 0;padding:0}
 .flow li{counter-increment:f;border-top:2px solid var(--green);padding-top:14px;color:#d6e1d9}
 .flow b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
 .flow b::before{content:counter(f) ". ";color:var(--green)}
@@ -149,22 +150,23 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .weights li{background:var(--deep);padding:14px 10px;font-size:14px;line-height:1.3}
 .weights li:first-child{border-radius:10px 0 0 10px}.weights li:last-child{border-radius:0 10px 10px 0}
 .weights li.mine{background:#2f7d4b}
-.weights b{display:block;font-size:20px;font-family:"Chakra Petch",Inter,sans-serif}
+.weights b{display:block;font-size:18px;font-stretch:125%;font-family:Anybody,"Instrument Sans",sans-serif}
 .note{font-size:15px;color:var(--mute);margin-top:12px}
-.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.shots{grid-column:span 3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .shots img{aspect-ratio:960/786;object-fit:cover;object-position:top}
 .did{margin:40px 0 0;border-top:1px solid var(--line)}
-.did div{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:6px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
+.did div{padding:18px 0;border-bottom:1px solid var(--line)}
 .did dt{font-weight:600}
 .did dd{margin:0;color:#d6e1d9;max-width:62em}
-.nid-end{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px clamp(24px,5vw,64px)}
+.nid-end>:first-child{grid-column:span 2}
 .nid-end p{color:#d6e1d9}
-@media(max-width:860px){.nid-intro{grid-template-columns:1fr}.shots{grid-template-columns:1fr;max-width:520px}.weights{grid-template-columns:1fr}.weights li{display:flex;justify-content:space-between;align-items:center;border-radius:0!important;font-size:15px}.weights b{order:2}.did div{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.proj{transition:none}}
+@media(max-width:860px){.hero .wrap,.about,.nid-intro,.sc,.tl,.coffee,.cgrid{grid-template-columns:minmax(0,1fr)}.jobs .job,.did div,.built{grid-template-columns:minmax(0,1fr);gap:8px}.job>div,.did dd,.shots,.nid-end>:first-child{grid-column:auto}.skills,.flow,.nid-end,.covers,.tracks{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.built{gap:24px}.photo{max-width:420px}.photo img{aspect-ratio:4/5}.shots{grid-template-columns:minmax(0,1fr);max-width:520px}.weights{grid-template-columns:1fr}.weights li{display:grid;grid-template-columns:4.5em 1fr;align-items:center;border-radius:0!important;font-size:15px}}
+@media(max-width:600px){.projects,.past,.skills,.flow,.nid-end{grid-template-columns:minmax(0,1fr)}.facts div,.crow{grid-template-columns:7em minmax(0,1fr);gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#neuralid">NeuralID</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#soundcloud">Music</a><a href="#music">Bands</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Onur Kaya</b><div class="links"><a href="#about">About</a><a href="#neuralid">NeuralID</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#soundcloud">Music</a><a href="#music">Bands</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero"><div class="wrap">
   <div class="txt">
@@ -184,7 +186,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 
 <section class="band" id="about"><div class="wrap about">
   <div>
-    <h2 style="margin-bottom:20px">About</h2>
+    <h2 style="margin-bottom:16px">About</h2>
     <p class="big">I graduate in Computer Engineering from TED University in January 2027 and I'm ready to start full-time. At 21 I opened a coffee shop, which taught me to own problems end to end and stay calm with customers. I've interned in game development and product analysis, and I build my own tools, like the point-of-sale app my café runs on.</p>
   </div>
   <dl class="facts">
@@ -236,13 +238,13 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   </div>
 
   <div>
-    <h3>What I built</h3>
-    <p class="lede">I worked across the Java backend, the React interface, the Python data tools and the deployment.</p>
+    <div class="built"><div><h3>What I built</h3>
+    <p class="lede">I worked across the Java backend, the React interface, the Python data tools and the deployment.</p></div>
     <div class="shots">
       <figure><img src="img/neuralid-para.webp" width="960" height="786" loading="lazy" alt="Paragraph typing test with one mistyped letter marked in red"><figcaption><b>Paragraph typing</b>I built the first version: a text chosen so that common letter pairs repeat, and the timing features taken from it. My teammate Zümra extended it.</figcaption></figure>
       <figure><img src="img/neuralid-code.webp" width="960" height="786" loading="lazy" alt="Code entry test showing a six-digit code and a half-filled input"><figcaption><b>Code entry</b>Six-digit codes that show how you move along the number row, how you correct a digit and how long you wait before Enter.</figcaption></figure>
       <figure><img src="img/neuralid-stroop.webp" width="960" height="786" loading="lazy" alt="Stroop test: the word RED written in blue, with a key for each colour"><figcaption><b>Stroop</b>Colour words in the wrong ink. It measures how much the conflict slows you down and how you react after a mistake.</figcaption></figure>
-    </div>
+    </div></div>
     <dl class="did">
       <div><dt>Result screen</dt><dd>Shows the score, risk and decision for every test in demo mode, so a result can be traced back to the test that caused it.</dd></div>
       <div><dt>Backend</dt><dd>Task list, consistent error responses, abandoned sessions, and feature extraction that runs in the background after a session is submitted.</dd></div>
@@ -261,7 +263,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
       <p>In normal use the session is only collected. Demo mode also shows the verdict: this example passes overall even though the sign-in looked unusual.</p>
       <p>The team has its own analyst panel, where each session can be opened to see what raised its risk.</p>
     </div>
-    <figure><img src="img/neuralid-result.webp" width="960" height="984" loading="lazy" style="max-width:520px;margin-inline:auto" alt="Demo result screen: identity verified, with a table of scores for each test"><figcaption style="text-align:center">Result screen with sample data</figcaption></figure>
+    <figure><img src="img/neuralid-result.webp" width="960" height="984" loading="lazy" alt="Demo result screen: identity verified, with a table of scores for each test"><figcaption>Result screen with sample data</figcaption></figure>
   </div>
 
   <div class="nid-end">
@@ -276,23 +278,38 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   <div class="jobs" id="jobs"></div>
 </div></section>
 
-<section class="band" id="skills" style="background:var(--bg2)"><div class="wrap">
+<section class="band" id="projects" style="background:var(--bg2)"><div class="wrap">
+  <div class="sechead"><h2>Projects</h2><p class="muted">More on <a href="https://github.com/mooringaa">github.com/mooringaa</a>.</p></div>
+  <div class="projects" id="projgrid"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
   <div class="sechead"><h2>Skills</h2></div>
   <div class="skills" id="skillgrid"></div>
 </div></section>
 
-<section class="band" id="soundcloud"><div class="wrap sc">
-  <div class="t">
-    <h2>Solo music</h2>
-    <p class="big">Electronic music I write, produce and release on my own with synthesizers and Logic Pro, out on all major streaming platforms. The newest track is <i>we are eleven.</i></p>
-    <div class="cta"><a class="btn main" href="https://soundcloud.com/mooringaa">Listen on SoundCloud</a></div>
+<section class="band" id="soundcloud" style="background:var(--bg2)"><div class="wrap">
+  <div class="sc">
+    <div class="t">
+      <h2>Solo music</h2>
+      <p class="big">My new EP, Penumbra, is out now: four electronic tracks I wrote, produced and released on my own with synthesizers and Logic Pro.</p>
+      <div class="ep">
+        <a href="https://soundcloud.com/mooringaa/cinder-1">Cinder</a>
+        <a href="https://soundcloud.com/mooringaa/kinetic-flora-2">Kinetic Flora</a>
+        <a href="https://soundcloud.com/mooringaa/sub-umbra-3">Sub Umbra</a>
+        <a href="https://soundcloud.com/mooringaa/instructional-film-do-not-watch-after-dark-4">Instructional Film (Do Not Watch After Dark)</a>
+      </div>
+      <div class="cta"><a class="btn main" href="https://soundcloud.com/mooringaa/sets/penumbra">Play Penumbra on SoundCloud</a><a class="btn" href="https://soundcloud.com/mooringaa">All my tracks</a></div>
+      <p class="muted">My music is also on the major streaming platforms.</p>
+    </div>
+    <iframe class="player" title="Penumbra EP by Onur Kaya on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/mooringaa/sets/penumbra&amp;color=%233e9b5f&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
   </div>
-  <iframe class="player" title="we are eleven. by Onur Kaya on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/mooringaa/we-are-eleven&amp;color=%233e9b5f&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;visual=false"></iframe>
-</div><div class="wrap tracks" id="tracks"></div></section>
+  <h3 class="singles">Singles</h3>
+  <div class="tracks" id="tracks"></div>
+</div></section>
 
 <section class="band music" id="music"><div class="wrap">
   <div class="tl">
-    <img src="img/terralogic.jpg" alt="Terralogic artwork: a fractured head in a starfield">
     <div class="t">
       <h2>Terralogic</h2>
       <p class="big">Member of Terralogic. I compose and arrange, edit video and handle publishing and the band's social media.</p>
@@ -300,22 +317,17 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
         <a class="btn main" href="https://www.instagram.com/terralogicband/">@terralogicband on Instagram</a>
       </div>
     </div>
+    <img src="img/terralogic.jpg" alt="Terralogic artwork: a fractured head in a starfield">
   </div>
   <h3 style="margin-bottom:16px">Releases</h3>
   <div class="covers" id="covers"></div>
-  <div class="ctrl"><button id="prev" aria-label="Previous covers">←</button><button id="next" aria-label="Next covers">→</button></div>
   <div class="past">
     <div><h3>Thy Pallor</h3><small>Former guitarist</small><p>Songwriting, recording and live shows, including a concert in Istanbul.</p></div>
     <div><h3>Cursed in Eternity</h3><small>Former guitarist</small><p>Songwriting and arranging; together with Thy Pallor, 40+ songs between 2021 and 2025.</p></div>
   </div>
 </div></section>
 
-<section class="band" id="projects" style="background:var(--bg2)"><div class="wrap">
-  <div class="sechead"><h2>Projects</h2><p class="muted">More on <a href="https://github.com/mooringaa">github.com/mooringaa</a>.</p></div>
-  <div class="projects" id="projgrid"></div>
-</div></section>
-
-<section class="band"><div class="wrap coffee">
+<section class="band" style="background:var(--bg2)"><div class="wrap coffee">
   <div>
     <h2 style="margin-bottom:16px">Coffeelin</h2>
     <p class="big">I founded Coffeelin Dessert &amp; Coffee House in 2024 and ran it until January 2026; I still work there as a part-time barista. I handled operations, suppliers and customers, ran social media and promotions, built the website and wrote FöyPlus, the app the café runs on.</p>
@@ -371,7 +383,8 @@ const covers=[
 ];
 const art=id=>`https://i1.sndcdn.com/artworks-${id}-t500x500.jpg`;
 const tracks=[
- [art('TKa1byogUzoUtEMy-L2dcVQ'),'we are eleven.','Dec 2026 · newest','we-are-eleven'],
+ [art('fb8MY81pT622s9WI-NYV7ng'),'Cinder','Dec 2026','cinder'],
+ [art('TKa1byogUzoUtEMy-L2dcVQ'),'we are eleven.','Dec 2026','we-are-eleven'],
  [art('J60h1H6WoU9mTey6-ryS2XQ'),'Instructional Film (Do Not Watch After Dark)','Dec 2026','instructional-film-do-not'],
  [art('TwXvxhgiacqdQPBk-Zi5pTw'),'paper lanterns','Dec 2026','paper-lanterns-1'],
  [art('CoFV3sGcrM50Xxnx-3sSOfA'),'Low Tide','Dec 2026','low-tide'],
@@ -384,11 +397,6 @@ const tracks=[
 document.getElementById('tracks').innerHTML=tracks.map(([f,t,s,u])=>`<a class="track" href="https://soundcloud.com/mooringaa/${esc(u)}"><img src="${esc(f)}" alt="${esc(t)} cover art" loading="lazy"><div><b>${esc(t)}</b><br><span>${esc(s)}</span></div></a>`).join('');
 const cv=document.getElementById('covers');
 cv.innerHTML=covers.map(([f,t,s])=>`<figure><img src="img/${esc(f)}" alt="${esc(t)} cover art" loading="lazy"><figcaption>${esc(t)}<span>${esc(s)}</span></figcaption></figure>`).join('');
-const step=d=>cv.scrollBy({left:d*(cv.firstElementChild?.offsetWidth||220)*1.1,behavior:'smooth'});
-document.getElementById('prev').addEventListener('click',()=>step(-1));
-document.getElementById('next').addEventListener('click',()=>step(1));
-cv.tabIndex=0;cv.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
-
 const projects=[
  ['FöyPlus','JavaScript · PWA · Supabase','Point-of-sale, stock and profitability app for cafés. Runs on Android and desktop with shared data, deducts stock from recipes, works offline and syncs later, with a QR menu, loyalty program and daily reports.','https://github.com/mooringaa/foyplus'],
  ['your-trip-planner','JavaScript','Browser-based trip planner for building day-by-day trips with a map and budget tracking.','https://github.com/mooringaa/your-trip-planner'],
