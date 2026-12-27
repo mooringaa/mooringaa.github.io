@@ -4,11 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Onur Kaya</title>
-<link rel="preload" href="fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Playfair Display";src:url(fonts/playfair-display-latin-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
-@font-face{font-family:"Playfair Display";src:url(fonts/playfair-display-latin.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Cormorant";src:url(fonts/cormorant-latin-ext.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
 @font-face{font-family:"Cormorant";src:url(fonts/cormorant-latin.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Manrope";src:url(fonts/manrope-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
@@ -17,7 +15,7 @@
    IDEA liner notes for a record: a portrait, credits, cover art, contact
    PICTURE the framed portrait beside the name; the covers as a wall in the music band
    COLOUR one night palette: green-black ground, bone text, forest green for names and actions, pale sage support
-   TYPE Playfair Display for the name and section titles, Cormorant for subheads and lead paragraphs, Manrope for everything read small; all served from /fonts
+   TYPE Cormorant for the name, all titles and lead paragraphs, Manrope for everything read small; all served from /fonts
    LAYOUT one four-column grid (halves or quarters, 32px gutters) for every section, all text left-aligned; phone: one column */
 :root{color-scheme:dark;--bg:#0b100d;--bg2:#121a15;--line:#24352a;--ink:#eef3ee;--mute:#a9bcae;--green:#3e9b5f;--deep:#1f5a37;--sage:#a9d8b6}
 *{font-variant-numeric:lining-nums}
@@ -26,28 +24,28 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.08;font-weight:600;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(34px,4.2vw,54px)}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;line-height:1.08;font-weight:600;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,5vw,66px);line-height:1}
 h3,.big{font-family:Cormorant,Georgia,serif}
 h3{font-size:27px;font-weight:600;line-height:1.15;letter-spacing:0}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 /* shared grid */
-.hero .wrap,.about,.nid-intro,.sc,.tl,.coffee,.cgrid,.projects,.past{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.hero .wrap,.about,.nid-intro,.sc,.coffee,.cgrid,.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
 .jobs .job,.did div,.skills,.flow,.nid-end,.covers,.built{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .muted{color:var(--mute)}
 .big{font-size:clamp(23px,2vw,27px);font-weight:500;line-height:1.36;color:#e6eee8;font-variant-numeric:lining-nums}
 nav{padding-inline:max(5vw,16px);position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;padding-block:12px;flex-wrap:wrap}
-nav b{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:21px;margin-right:auto}
+nav b{font-family:Cormorant,Georgia,serif;font-weight:700;font-size:25px;margin-right:auto}
 nav .links{display:flex;gap:20px}
 nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:var(--ink)}
 .hero{padding-inline:max(5vw,16px);background:radial-gradient(110% 90% at 80% 30%,#163322 0%,var(--bg) 60%)}
 .hero .wrap{align-items:center;padding-block:clamp(40px,6vw,88px)}
 .hero .txt{display:flex;flex-direction:column;gap:22px}
-.hero h1{font-size:clamp(68px,10vw,148px);line-height:.92;letter-spacing:-.025em;margin:0 0 14px -.03em}
+.hero h1{font-size:clamp(84px,12vw,176px);line-height:.8;letter-spacing:-.03em;margin:0 0 20px -.03em}
 .hero h1 span{display:block;color:var(--green)}
 .roles{display:flex;flex-wrap:wrap;gap:8px}
 .roles span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--mute)}
@@ -84,9 +82,15 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px}
 .music{background:linear-gradient(180deg,var(--bg) 0%,#0a120e 100%)}
-.tl{margin-bottom:56px}
-.tl img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
-.tl .t{display:grid;gap:16px}
+.bands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:32px}
+.bands>div{border-top:1px solid var(--line);padding-top:18px}
+.bands .lead{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.bands .lead h3{font-size:34px}
+.bands .lead img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.bands small{display:block;color:var(--green);font-weight:600;font-size:14px;line-height:1.45;margin:6px 0 10px}
+.bands p{color:#d6e1d9}
+.bands p+p{margin-top:8px}
+.coffee{align-items:center}
 .covers figure{margin:0}
 .covers img{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:0 10px 30px -12px #000}
 .covers figcaption{margin-top:10px;font-size:15px}
@@ -101,14 +105,10 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .singles{margin-block:56px 20px}
 .track{display:grid;gap:10px;align-content:start;text-decoration:none}
 .track img,.track .noart{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%;border:1px solid var(--line)}
-.track .noart{display:grid;place-items:center;background:linear-gradient(135deg,var(--deep),#0d1f15);font-family:"Playfair Display",Georgia,serif;font-size:22px;text-align:center;padding:12px}
+.track .noart{display:grid;place-items:center;background:linear-gradient(135deg,var(--deep),#0d1f15);font-family:Cormorant,Georgia,serif;font-size:22px;text-align:center;padding:12px}
 .track b{font-weight:600}
 .track span{color:var(--mute);font-size:14px}
 .track:hover img,.track:hover .noart{border-color:var(--green)}
-.past{margin-top:56px}
-.past div{border-top:1px solid var(--line);padding-top:18px}
-.past small{display:block;color:var(--green);font-weight:600;font-size:14px;margin:6px 0 8px}
-.past p{color:#d6e1d9}
 .proj{border-top:1px solid var(--line);padding:18px 0 14px;display:grid;gap:8px;align-content:start;text-decoration:none}
 .proj:hover{border-color:var(--green)}
 .proj:hover h3{color:var(--sage)}
@@ -133,7 +133,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .nid .wrap>*+*{margin-top:clamp(48px,6vw,80px)}
 .nid h3{font-size:clamp(28px,2.6vw,34px);margin-bottom:12px}
 .nid-intro .t{display:grid;gap:18px}
-.nid h2{font-size:clamp(48px,6.6vw,88px)}
+.nid h2{font-size:clamp(58px,7.6vw,104px);line-height:.9}
 .nid figure{margin:0}
 .nid figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .nid figcaption{margin-top:12px;font-size:15px;color:#d6e1d9}
@@ -161,7 +161,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .weights li{background:var(--deep);padding:14px 10px;font-size:14px;line-height:1.3}
 .weights li:first-child{border-radius:10px 0 0 10px}.weights li:last-child{border-radius:0 10px 10px 0}
 .weights li.mine{background:#2f7d4b}
-.weights b{display:block;font-size:22px;font-weight:600;font-family:"Playfair Display",Georgia,serif}
+.weights b{display:block;font-size:26px;font-weight:600;font-family:Cormorant,Georgia,serif}
 .note{font-size:15px;color:var(--mute);margin-top:12px}
 .shots{grid-column:span 3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .shots img{aspect-ratio:960/786;object-fit:cover;object-position:top}
@@ -171,8 +171,8 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .did dd{margin:0;color:#d6e1d9;max-width:62em}
 .nid-end>:first-child{grid-column:span 2}
 .nid-end p{color:#d6e1d9}
-@media(max-width:860px){.hero .wrap,.about,.nid-intro,.sc,.tl,.coffee,.cgrid{grid-template-columns:minmax(0,1fr)}.jobs .job,.did div,.built{grid-template-columns:minmax(0,1fr);gap:8px}.job>div,.did dd,.shots,.nid-end>:first-child{grid-column:auto}.skills,.flow,.nid-end,.covers,.tracks,.certs ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.built{gap:24px}.photo{max-width:420px}.photo img{aspect-ratio:4/5}.shots{grid-template-columns:minmax(0,1fr);max-width:520px}.weights{grid-template-columns:1fr}.weights li{display:grid;grid-template-columns:4.5em 1fr;align-items:center;border-radius:0!important;font-size:15px}}
-@media(max-width:600px){.projects,.past,.skills,.flow,.nid-end,.certs ul{grid-template-columns:minmax(0,1fr)}.facts div,.crow{grid-template-columns:7em minmax(0,1fr);gap:16px}}
+@media(max-width:860px){.hero .wrap,.about,.nid-intro,.sc,.coffee,.cgrid{grid-template-columns:minmax(0,1fr)}.bands{grid-template-columns:repeat(2,minmax(0,1fr))}.jobs .job,.did div,.built{grid-template-columns:minmax(0,1fr);gap:8px}.job>div,.did dd,.shots,.nid-end>:first-child{grid-column:auto}.skills,.flow,.nid-end,.covers,.tracks,.certs ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.built{gap:24px}.photo{max-width:420px}.photo img{aspect-ratio:4/5}.shots{grid-template-columns:minmax(0,1fr);max-width:520px}.weights{grid-template-columns:1fr}.weights li{display:grid;grid-template-columns:4.5em 1fr;align-items:center;border-radius:0!important;font-size:15px}}
+@media(max-width:600px){.bands .lead{grid-template-columns:minmax(0,1fr);gap:18px}.bands .lead,.bands{grid-column:auto}.bands .lead img{max-width:220px}.bands,.projects,.skills,.flow,.nid-end,.certs ul{grid-template-columns:minmax(0,1fr)}.facts div,.crow{grid-template-columns:7em minmax(0,1fr);gap:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -201,7 +201,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <h2 style="margin-bottom:16px">About</h2>
     <p class="big">I graduate in Computer Engineering from TED University in January 2027 and I'm looking for a full-time backend, full-stack or game developer role.</p>
     <p style="margin-top:16px">I built FöyPlus, an offline-first point-of-sale and stock app for cafés, and a Unity game prototype during my internship at Frantic Games.</p>
-    <p style="margin-top:12px">Founding and running my own coffee shop at 21 taught me to own problems end to end and work well under pressure. My mother now runs the café, so I'm fully available to work full-time.</p>
+    <p style="margin-top:12px">Founding and running my own coffee shop at 21 taught me to own problems end to end and work well under pressure.</p>
   </div>
   <dl class="facts">
     <div><dt>Looking for</dt><dd>Full-time backend, full-stack or game developer role</dd></div>
@@ -326,22 +326,17 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 </div></section>
 
 <section class="band music" id="music"><div class="wrap">
-  <div class="tl">
-    <div class="t">
-      <h2>Terralogic</h2>
-      <p class="big">Composer, arranger and media lead since January 2025. I also edit the band's videos and handle publishing and social media.</p>
-      <div class="cta">
-        <a class="btn main" href="https://www.instagram.com/terralogicband/">@terralogicband on Instagram</a>
-      </div>
+  <h2>Bands</h2>
+  <div class="bands">
+    <div class="lead">
+      <img src="img/terralogic.jpg" alt="Terralogic artwork: a fractured head in a starfield" loading="lazy">
+      <div><h3>Terralogic</h3><small>Composer, arranger and media lead, since January 2025</small><p>I also edit the band's videos and handle publishing and social media.</p><p><a href="https://www.instagram.com/terralogicband/">@terralogicband</a></p></div>
     </div>
-    <img src="img/terralogic.jpg" alt="Terralogic artwork: a fractured head in a starfield">
-  </div>
-  <h3 style="margin-bottom:16px">Releases</h3>
-  <div class="covers" id="covers"></div>
-  <div class="past">
     <div><h3>Thy Pallor</h3><small>Guitarist and songwriter, until 2025</small><p>Songwriting, recording and live shows, including a concert in Istanbul.</p></div>
     <div><h3>Cursed in Eternity</h3><small>Guitarist and songwriter, until 2025</small><p>Across both bands I co-wrote 40+ songs from 2021 to 2025 and helped grow monthly listeners by over 500%.</p></div>
   </div>
+  <h3 class="singles">Terralogic releases</h3>
+  <div class="covers" id="covers"></div>
 </div></section>
 
 <section class="band" style="background:var(--bg2)"><div class="wrap coffee">
@@ -405,10 +400,10 @@ const certs=[
 document.getElementById('certs').innerHTML=certs.map(([n,o,d])=>`<li>${esc(n)}<span>${esc(o)}, ${esc(d)}</span></li>`).join('');
 
 const covers=[
- ['terra.jpg','TERRA','Terralogic · single'],
- ['subsurface.jpg','Subsurface','Terralogic'],
- ['resonanzfeld-1.jpg','Resonanzfeld vol. 1','Terralogic'],
- ['resonanzfeld-2.jpg','Resonanzfeld vol. 2','Terralogic']
+ ['terra.jpg','TERRA','Single'],
+ ['subsurface.jpg','Subsurface',''],
+ ['resonanzfeld-1.jpg','Resonanzfeld vol. 1',''],
+ ['resonanzfeld-2.jpg','Resonanzfeld vol. 2','']
 ];
 const art=id=>`https://i1.sndcdn.com/artworks-${id}-t500x500.jpg`;
 const tracks=[
@@ -439,9 +434,7 @@ document.getElementById('projgrid').innerHTML=projects.map(([n,t,d,u])=>`<a clas
 const socials=[
  ['Instagram','@mooringaa','https://www.instagram.com/mooringaa/'],
  ['GitHub','mooringaa','https://github.com/mooringaa'],
- ['SoundCloud','Onur Kaya','https://soundcloud.com/mooringaa'],
- ['Bandcamp','mooringaa','https://bandcamp.com/mooringaa'],
- ['Terralogic','@terralogicband','https://www.instagram.com/terralogicband/']
+ ['SoundCloud','Onur Kaya','https://soundcloud.com/mooringaa']
 ];
 document.getElementById('socials').innerHTML=socials.map(([n,h,u])=>`<a class="crow" href="${esc(u)}"><b>${esc(n)}</b><span>${esc(h)}</span></a>`).join('');
 
